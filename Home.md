@@ -52,11 +52,6 @@ Note:a.每个条件后面要使用冒号 :，表示接下来是满足条件后�
 12. Python pass是空语句，是为了保持程序结构的完整性
     pass 不做任何事情，一般用做占位语句
 13. 格式化字符串的函数 str.format()，它增强了字符串格式化的功能, 基本语法是通过 {} 和 : 来代替以前的 % 。
-format 函数可以接受不限个参数，位置可以不按顺序。
-e.g.:
- >>>"{} {}".format("hello", "world")    # 不设置指定位置，按默认顺序
-   'hello world'
- >>> "{0} {1}".format("hello", "world")  # 设置指定位置
-    'hello world'
- >>> "{1} {0} {1}".format("hello", "world")  # 设置指定位置
-    'world hello world'
+format 函数可以接受不限个参数，位置可以不按顺序。e.g.:
+`>>> "{1} {0} {1}".format("hello", "world")  # 设置指定位置
+     'world hello world'`
