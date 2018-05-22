@@ -58,3 +58,5 @@ format 函数可以接受不限个参数，位置可以不按顺序
 16. 关键字参数和函数调用关系紧密，函数调用使用关键字参数来确定传入的参数值。使用关键字参数允许函数调用时参数的顺序与声明时不一致，因为 Python 解释器能够用参数名匹配参数值
 17. 默认参数必须放在最后面，否则会报：SyntaxError: non-default argument follows default argument
 18. Python 中只有模块（module），类（class）以及函数（def、lambda）才会引入新的作用域，其它的代码块（如 if/elif/else/、try/except、for/while等）是不会引入新的作用域的，也就是说这些语句内定义的变量，外部也可以访问
+19. 如果要创建一个空集合，你必须用 set() 而不是 {} ；后者创建一个空的字典
+20. 
